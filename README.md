@@ -24,6 +24,7 @@ program. Each project lives in its own top-level directory with its own
 | [`ES6_data_manipulation`](./ES6_data_manipulation) | Arrays with map/filter/reduce, typed arrays, and the Set and Map data structures |
 | [`Node_JS_basic`](./Node_JS_basic) | Node.js modules, stdin, file reads, http and Express servers, and an ES6 Express app |
 | [`unittests_in_js`](./unittests_in_js) | Mocha, Chai and Sinon unit tests, plus integration tests against a small Express API |
+| [`queuing_system_in_js`](./queuing_system_in_js) | Redis from Node.js, pub/sub, Kue job queues with tests, and an Express stock reservation API |
 
 More projects will be added here as new directories as the program progresses.
 
